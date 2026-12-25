@@ -62,7 +62,7 @@ DB_USER={user} (specify user used)
 DB_PASSWORD={password} (specify password of the database)
 DB_NAME={name} (name of the database)
 ```
-Note that to run using the deployed server you need only configure 'PORT' all other values must remain unchanged.
+`.env.example` holds the names to fill in. The `.env` file stays on your machine and out of git.
 
 5. Run the application:
 
